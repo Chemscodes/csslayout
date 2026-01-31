@@ -1,0 +1,26 @@
+.container { /* cible la classe container */
+    width: 1000px; /* largeur fixe de 1000 pixels */
+    height: 100vh; /* hauteur de 100% de la fenêtre */
+    display: grid; /* active la grille CSS */
+    grid-template-columns: repeat(3,2fr) ; /* 3 colonnes de largeur automatique */
+    grid-template-rows: auto auto auto;
+     /* 3 lignes de hauteur automatique */
+     grid-template-columns: 1fr 2fr 1fr; /* 3 colonnes avec des fractions */
+    grid-column-gap: 10px  ; /* espace de 10px entre les éléments */ 
+    grid-template-rows: 1fr 3fr 1fr; /* 3 lignes avec des fractions */  
+} /* fin du bloc container */
+.container2{
+    display: grid; /* active la grille CSS */
+    grid-template-columns: repeat(4, minmax(100px, auto)); /* 4 colonnes avec une largeur minimale de 100px et maximale automatique */
+    grid-gap: 15px; /* espace de 15px entre les éléments */
+}
+.element1{
+   grid-column-start: 1; /* positionne l'élément dans la grille */
+   grid-column-end: 3; /* positionne l'élément dans la grille */
+   grid-row-start: 1; /* positionne l'élément dans la grille */
+   grid-row-end: 2; /* positionne l'élément dans la grille */
+   z-index: 1; /* positionne l'élément au-dessus des autres */
+   grid-column-end: span 2; /* l'élément s'étend sur 2 colonnes */
+   grid-column: 1 / span  2; /* l'élément commence à la colonne 1 et s'étend sur 2 colonnes */
+   grid-area: 1/2 / 2/3 ; /* positionne l'élément dans la grille en utilisant les lignes et colonnes de début et de fin */
+}
